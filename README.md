@@ -9,7 +9,7 @@ Trabalho com um **ERP completo**, do pedido à nota e ao caixa:
 - 🧾 **Fiscal e faturamento**: NF-e, NFS-e e CT-e, ordens de faturamento, faturamento de serviços, regras de tributação (CST, classificação fiscal, alíquotas) e adequação à reforma tributária (IBS/CBS)
 - 🛒 **Comercial**: pedidos de venda, força de vendas, tabelas de preço, planos de pagamento, comissões, metas e contratos
 - 🏭 **Produção (PCP)**: ordens de produção, estrutura de produtos e grades, roteiros, centros de trabalho, apontamentos de produção e de horas, planejamento de necessidades e facção
-- 📦 **Estoque e logística**: movimentação e posição de estoque, lotes, depósitos, embalagens, embarque, integração com WMS e códigos GS1
+- 📦 **Estoque e logística**: movimentação e posição de estoque, lotes, depósitos, embalagens, embarque, integração com WMS
 - 🛍️ **Compras e importação**: solicitações e pedidos de compra, pedidos de importação e cotação de moedas
 - 💰 **Financeiro**: contas a pagar e a receber, baixas, boletos, cobrança, fluxo e saldo de caixa, plano de contas e centros de custo
 - 🔌 **Integrações**: pagamentos (Mercado Pago e Belluno), e-commerce, consulta de CNPJ/CPF e crédito (Serasa)
