@@ -3,8 +3,15 @@
 Desenvolvedor de **ERP** em Brusque/SC. Meu forte é a área **fiscal e de faturamento**: emissão e captura de NF-e, CT-e e NFS-e, integração com a SEFAZ e, agora, a **reforma tributária (IBS/CBS)**.
 
 No dia a dia também trabalho com o resto do ERP:
-- 🏭 **Produção**: planejamento de produção (PCP) e apontamentos
-- 💰 **Financeiro**: fluxo de caixa
+
+- 🧾 **Fiscal e faturamento**: NF-e, NFS-e e CT-e, ordens de faturamento, faturamento de serviços, regras de tributação (CST, classificação fiscal, alíquotas) e a adequação à **reforma tributária (IBS/CBS)**
+- 🛒 **Comercial**: pedidos de venda, força de vendas, tabelas de preço, planos de pagamento, comissões, metas e contratos
+- 🏭 **Produção (PCP)**: ordens de produção, estrutura de produtos e grades, roteiros, centros de trabalho, apontamentos de produção e de horas, planejamento de necessidades e facção
+- 📦 **Estoque e logística**: movimentação e posição de estoque, lotes, depósitos, embalagens, embarque, integração com WMS e códigos GS1
+- 🛍️ **Compras e importação**: solicitações e pedidos de compra, pedidos de importação e cotação de moedas
+- 💰 **Financeiro**: contas a pagar e a receber, baixas, boletos, cobrança, fluxo e saldo de caixa, plano de contas e centros de custo
+- 🔌 **Integrações**: Pagamentos (Mercado Pago e Belluno), e-commerce, consulta de CNPJ/CPF e crédito (Serasa).
+- 🔐 **Plataforma**: API REST com autenticação JWT, perfis e permissões, auditoria, jobs em segundo plano e servidor MCP para agentes de IA
 - 📊 **Relatórios** gerenciais e operacionais
 
 Hoje estou na **ASV Soluções**. Sou formado em **Sistemas de Informação** pela UNIASSELVI e estou cursando **pós-graduação em IA para Desenvolvedores**.
