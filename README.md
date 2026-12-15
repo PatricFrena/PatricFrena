@@ -1,6 +1,6 @@
 ## Olá, eu sou o Patric 👋
 
-Desenvolvedor de **ERP** em Brusque/SC. Meu forte é a área **fiscal e de faturamento**: emissão e captura de NF-e, CT-e e NFS-e, integração com a SEFAZ e, agora, a **reforma tributária (IBS/CBS)**.
+Desenvolvedor de **ERP** em Brusque/SC, com **4 anos de experiência**. Meu forte é a área **fiscal e de faturamento**: emissão e captura de NF-e, CT-e e NFS-e, integração com a SEFAZ e, agora, a **reforma tributária (IBS/CBS)**.
 
 Hoje estou na **ASV Soluções**. Sou formado em **Sistemas de Informação** pela UNIASSELVI e estou cursando **pós-graduação em IA para Desenvolvedores**.
 
