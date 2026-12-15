@@ -12,7 +12,7 @@ Trabalho com um **ERP completo**, do pedido à nota e ao caixa:
 - 📦 **Estoque e logística**: movimentação e posição de estoque, lotes, depósitos, embalagens, embarque, integração com WMS
 - 🛍️ **Compras e importação**: solicitações e pedidos de compra, pedidos de importação e cotação de moedas
 - 💰 **Financeiro**: contas a pagar e a receber, baixas, boletos, cobrança, fluxo e saldo de caixa, plano de contas e centros de custo
-- 🔌 **Integrações**: pagamentos (Mercado Pago e Belluno), e-commerce, consulta de CNPJ/CPF e crédito (Serasa)
+- 🔌 **Integrações**: pagamentos (Mercado Pago e Belluno), e-commerce, frente de caixa, consulta de CNPJ/CPF e crédito (Serasa)
 - 🔐 **Plataforma**: API REST com autenticação JWT, perfis e permissões, auditoria, jobs em segundo plano e servidor MCP para agentes de IA
 - 📊 **Relatórios** gerenciais e operacionais
 
